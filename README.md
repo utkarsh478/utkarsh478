@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00b4d8,100:0d1117&height=200&section=header&text=Utkarsh%20Kumar&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=ECE%20%7C%20Robotics%20%7C%20FPGA%20%7C%20Computer%20Vision&descAlignY=60&descSize=18&animation=fadeIn" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Building+processors+from+scratch+%F0%9F%A7%A0;Robots+that+see+and+think+%F0%9F%A4%96;Vehicles+that+dive+autonomously+%F0%9F%8C%8A;FPGA+%7C+RISC-V+%7C+Computer+Vision)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Building+processors+from+scratch+%F0%9F%A7%A0;Robots+that+see+and+think+%F0%9F%A4%96;Vehicles+that+dive+autonomously+%F0%9F%8C%8A;FPGA+%7C+RISC-V+%7C+Computer+Vision+%7C+Embedded+Systems)](https://git.io/typing-svg)
 
 <br>
 
