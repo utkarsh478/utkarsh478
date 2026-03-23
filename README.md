@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00b4d8,100:0d1117&height=200&section=header&text=Utkarsh%20Kumar&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=ECE%20%7C%20Robotics%20%7C%20FPGA%20%7C%20Computer%20Vision&descAlignY=60&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00b4d8,100:0d1117&height=200&section=header&text=Utkarsh%20Kumar&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=ECE%20%7C%20Robotics%20%7C%20FPGA%20%7C%20Embedded%20Systems%20%7C%20Computer%20Vision&descAlignY=60&descSize=18&animation=fadeIn" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=700&lines=Building+processors+from+scratch+%F0%9F%A7%A0;Robots+that+see+and+think+%F0%9F%A4%96;Vehicles+that+dive+autonomously+%F0%9F%8C%8A;FPGA+%7C+RISC-V+%7C+Computer+Vision;Embedded+Systems+%7C+Robotics+%7C+VLSI)](https://git.io/typing-svg)
 
@@ -159,7 +159,7 @@ An interactive solar system explorer built with HTML/CSS/JS â€” [check it out â†
 <div align="center">
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=utkarsh478&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkarsh478&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkarsh478&layout=compact&theme=tokyonight&hide_border=true&hide=css"/>
 
 </div>
 
