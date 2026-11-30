@@ -205,7 +205,7 @@ Underwater robot for the AUV category, Proof-of-Concept round (GUJCOST 2025–26
 
 <div align="center">
 
-*Open to **embedded firmware** and **RTL/FPGA** roles for 2027, full-time or internship.*
+*Open for **embedded firmware** and **RTL/FPGA** .*
 
 *If you're building something close to the metal, let's talk.*
 
